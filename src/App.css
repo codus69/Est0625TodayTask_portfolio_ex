@@ -1,0 +1,46 @@
+body {
+  padding: 20px;
+}
+.main {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 16px auto;
+}
+nav li {
+  list-style: none;
+}
+nav li button {
+  padding: 2px 4px;
+  font-size: 14px;
+  cursor: pointer;
+  box-sizing: border-box;
+  border: 1px solid #555;
+  border-radius: 3px;
+}
+nav li button.active {
+  background: #ccc;
+  border: 1px solid #000;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+}
+.btn-group button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+figure {
+  width: 100%;
+}
+figure img {
+  min-width: 600px;
+}
